@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Better WhatFont</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Better WhatFont</h1>
+        <div class="toggle">
+          <div class="toggle-label" id="status-label">On</div>
+          <div class="switch" id="toggle-switch" role="button" aria-label="Toggle inspector">
+            <div class="knob"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <div class="info-title">How to Use</div>
+        <ul class="feature-list">
+          <li>Click the toggle to activate inspector</li>
+          <li>Click on any text element to inspect it</li>
+          <li>Tooltip stays open until you close it</li>
+          <li>Click any value to copy it instantly</li>
+          <li>Press ESC key to stop inspector</li>
+        </ul>
+      </div>
+
+      <div class="status-indicator" id="status-indicator">
+        <div class="status-dot"></div>
+        <span id="status-text">Inspector Active</span>
+      </div>
+
+      <button class="button" id="copy-btn">Copy Last Tooltip</button>
+
+      <div class="small">
+        💡 <b>ESC</b> to stop inspector • Click <b>✕</b> on tooltip to close
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
